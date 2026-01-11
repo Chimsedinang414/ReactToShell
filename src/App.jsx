@@ -13,18 +13,22 @@ const App = () => {
     address : "Hà Nội",
     job : "Developer",
     country: "Vietnam",
-    company: "Sioux Corp"
+    company: "Corp"
     
+   }
+   const addNewTodo = (name) => {
+    alert(`call me ${name}`);
    }
   
   return (
     <div className="todo-container">
       <div className="todo-title">Todo List</div>
-      <TodoNew />
+      <TodoNew addNewTodo={addNewTodo} />
       <TodoData
         name ={name}
         age = {age}
         data = {data}
+        
         />
 
       <div className="todo-image">

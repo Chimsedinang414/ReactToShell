@@ -1,5 +1,6 @@
 const MyComponent = () => {
-  const anhquan = "Hello,";
+  // const anhquan = "Hello,";
+  
   const aq = {
     name :"Quân",
     age : 22,
