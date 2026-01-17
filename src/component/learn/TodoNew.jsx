@@ -10,6 +10,7 @@ const TodoNew = (props) => {
     // alert("Click me")
     addNewTodo(valueInput);
     console.log(">>check valueInput: ", valueInput);
+    setValue("");// reset input field after click
     
   }
   const handleOnchange = (name) => {
@@ -20,9 +21,9 @@ const TodoNew = (props) => {
         <div className="todo-new"> 
         <input type="text" 
         onChange = {(event) => {handleOnchange(event)}}
+        value={valueInput}
         className="text-input"/>
       <button onClick={handleClick}>Add</button>
-      <div> Component = {valueInput}</div>
       </div>
     );
 }

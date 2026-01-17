@@ -1,14 +1,23 @@
+import { Button } from "antd";
+
 const TodoData =(props) => {
   // const {name, age, data} = props;
-  console.log(">>>>Check props: ", props);
+  const { todoList } = props;
+  console.log(">>>>Check props: ", todoList);
     return (
         <div className="todo-text">
-          <div> My name is {props.name}</div>
-      <div>Learning React</div>
-      <div>Learning JavaScript</div>
-      <div>
-        {JSON.stringify(props.todoList)}
-      </div>
+          {todoList.map((item, index) => {
+            console.log(">>> check item: ", item,index);
+          return (
+            <div  key = {index} className="todo-item">
+                <div> {item.name}</div>
+                <Button type ="primary"> Delete </Button>
+            </div>
+          )
+          
+          })}
+
+     
         </div>
     );
 }
