@@ -1,0 +1,48 @@
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+}
+
+/* LEFT MENU */
+.menu-left {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* RIGHT MENU */
+.menu-right {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/* ITEM */
+.menu-left li,
+.menu-right li {
+    list-style: none;
+}
+
+/* LINK */
+.menu-left li a,
+.menu-right li a {
+    display: block;
+    color: aliceblue;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+/* HOVER */
+.menu-left li a:hover,
+.menu-right li a:hover {
+    background-color: #111;
+}
+
+/* ACTIVE */
+a.active {
+    background-color: #be121b;
+}
